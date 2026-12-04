@@ -74,7 +74,11 @@ a:hover { text-decoration-thickness: 2px; }
 .cta { display: flex; flex-direction: column; align-items: center; gap: 10px; }
 .platforms { margin: 0; font-size: 14px; color: var(--muted); }
 
-/* App Store button, sized like Apple's badge (swap in the official artwork before launch) */
+/* Apple's App Store badge (official artwork, unaltered) */
+.store-badge-img { display: inline-block; line-height: 0; }
+.store-badge-img img { height: 58px; width: auto; display: block; }
+
+/* the old look-alike button, no longer used on the pages */
 .store-badge { display: inline-flex; align-items: center; justify-content: center; min-width: 190px; height: 58px; padding: 0 24px; border-radius: 12px; background: #000; color: #fff; text-decoration: none; border: 1px solid #a6a6a6; box-shadow: 0 6px 16px rgba(0,0,0,.18); transition: transform .15s ease, box-shadow .15s ease; }
 .store-badge:hover { transform: translateY(-1px); box-shadow: 0 10px 22px rgba(0,0,0,.24); }
 .store-badge .two { font-size: 25px; font-weight: 600; line-height: 1; letter-spacing: -.3px; text-align: left; }
